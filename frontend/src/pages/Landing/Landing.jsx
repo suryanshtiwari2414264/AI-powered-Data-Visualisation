@@ -1,25 +1,12 @@
 import PublicLayout from "../../components/layout/PublicLayout";
+import Hero from "./Hero";
 
 function Landing() {
-
   return (
-
     <PublicLayout>
-
-      <div className="min-h-screen flex items-center justify-center">
-
-        <h1 className="text-6xl font-bold">
-
-          Welcome to DataVision AI
-
-        </h1>
-
-      </div>
-
+      <Hero />
     </PublicLayout>
-
   );
-
 }
 
 export default Landing;
